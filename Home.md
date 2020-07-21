@@ -4,4 +4,3 @@
 * Make the webpage ✔️ 
 * Add The Code Spot ✔️ 
 * Add A-Frame games ❌ 
-not planned yet...
